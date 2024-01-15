@@ -1,3 +1,5 @@
+Powershell script updating wiki
+
 $pat = ''
 $header = @{ 'Authorization' = 'Basic ' + [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes(":$($pat)")); 'Version' = 'true'; }
 
