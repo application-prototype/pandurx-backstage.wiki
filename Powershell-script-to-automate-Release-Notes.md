@@ -1,5 +1,5 @@
 Powershell script updating wiki
-
+```
 $pat = ''
 $header = @{ 'Authorization' = 'Basic ' + [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes(":$($pat)")); 'Version' = 'true'; }
 
@@ -31,3 +31,5 @@ Invoke-RestMethod -Uri $uri -Method PUT -ContentType application/json -Headers $
 
 # PATCH https://dev.azure.com/{organization}/{project}/_apis/wiki/wikis/{wikiIdentifier}/pages/{id}?api-version=7.1-preview.1
 # PUT https://dev.azure.com/{organization}/{project}/_apis/wiki/wikis/{wikiIdentifier}/pages?path={path}&api-version=7.1-preview.1
+
+```
