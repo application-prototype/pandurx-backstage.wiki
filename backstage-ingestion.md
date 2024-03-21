@@ -23,6 +23,14 @@ Ingestion set up
 
 Save the sample JSON log provided and drop it into "Schema and transformation"
 
+Keep record of the following information
+logsIngestionEndpoint = ingestion endpoint => https://...-sq3g.canadacentral-1.ingest.monitor.azure.com
+ruleId = data collection rule id => dcr-...
+streamName = custom table name => "Custom-..._CL"
+
+const client = new LogsIngestionClient(logsIngestionEndpoint, credential);
+await client.upload(ruleId, streamName, logs);
+
 
 3. Querying the Custom table
 ![image](https://github.com/application-prototype/pandurx-backstage/assets/5798645/e5f19709-7e17-439a-9bfd-7836cf2350b0)
