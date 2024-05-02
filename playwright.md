@@ -17,6 +17,18 @@ test('new window handling-when second window resource url is not known', async({
 
 await page.goto('http://localhost:3000/');
 
+
+
+
+
+
+# auth:
+#   # see https://backstage.io/docs/auth/ to learn about auth providers
+#   providers:
+#     # See https://backstage.io/docs/auth/guest/provider
+#     guest: {}
+
+
   const [pageTwo] = await Promise.all([
 //listener
     page.waitForEvent('popup'),  
